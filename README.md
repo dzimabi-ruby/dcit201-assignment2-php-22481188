@@ -2,7 +2,7 @@
 
 Name: DZIMABI RUBY
 Student ID: 22481188
-Repository: YOUR PUBLIC REPOSITORY LINK
+Repository: https://github.com/dzimabi-ruby/dcit201-assignment2-php-22481188.git
 
 ## q1-encapsulation
 
